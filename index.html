@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix India – Watch TV Shows Online, Watch Movies Online</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="main">
+        <div class="box"></div>
+
+        <nav>
+            <span><img class="logo" src="assets/images/logo.svg" alt="Netflix Logo"></span>
+            <div class="nav-right">
+                <div class="language-dropdown">
+                    <svg class="translate-icon" viewBox="0 -960 960 960" fill="currentColor">
+                        <path
+                            d="m476-80 182-480h84l182 480h-84l-43-120H521l-43 120h-45Zm98-186h114l-56-156h-2l-56 156ZM120-280v-80h280v80H120Zm146-120q-31-54-53-112T172-612h92q12 30 27.5 58t36.5 56q35-37 61.5-81.5T434-680H40v-80h320v-80h80v80h320v80H480q-17 47-44 92.5T374-506q42 45 93 80t111 50l-32 84q-69-21-130.5-62.5T302-452q-35 39-77 71.5T140-350l-22-68q48-18 89.5-45.5T266-400Z" />
+                    </svg>
+                    <select id="language-select">
+                        <option value="en" selected>English</option>
+                        <option value="hi">हिन्दी (Hindi)</option>
+                        <option value="es">Español</option>
+                    </select>
+                </div>
+                <button class="btn btn-red-sm">Sign In</button>
+            </div>
+        </nav>
+
+        <div class="hero">
+            <h1 class="hero-title">Unlimited movies,<br>shows, and more</h1>
+            <p class="hero-subtitle">Starts at ₹149. Cancel at any time.</p>
+            <p class="hero-description">Ready to watch? Enter your email to create or restart your membership.</p>
+
+            <form class="hero-buttons" onsubmit="event.preventDefault();">
+                <input type="email" placeholder="Email Address" required>
+                <button type="submit" class="btn btn-red">Get Started &gt;</button>
+            </form>
+        </div>
+
+        <div class="curve-container">
+            <div class="curve-line"></div>
+        </div>
+    </div>
+
+    <div class="separation"></div>
+
+    <div class="trending-container">
+        <h2 class="trending-title">Trending Now</h2>
+
+        <div class="carousel-wrapper">
+            <div class="trending-card">
+                <div class="number-rank">1</div>
+                <div class="image-container">
+                    <img src="https://occ-0-4409-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABV634RJ705XipxQXbUOmWTlPM6NMLGOMgv8O6-1mpxjUiHuGTO8aU_smM_58vn7E3eNAHVvWJq0PdI-Nfb186hH-lCfPKhOAdpg.webp?r=92a"
+                        alt="Bhooth Bangla">
+                </div>
+            </div>
+
+            <div class="trending-card">
+                <div class="number-rank">2</div>
+                <div class="image-container">
+                    <img src="https://occ-0-4409-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABY63h-h1Gon9p3n_dSWmou2ZyN__EntViMFXWrNen_vEcZGZ7-_P9_z-hxdiUdzgbN83VIT29Y9tL6qEg5MJryhB2k6k1kxsyeFMlH5GvvBIqaqk_qc8LS0XezttgoZGS2hX.webp?r=58c"
+                        alt="Teach You A Lesson">
+                </div>
+            </div>
+
+            <div class="trending-card">
+                <div class="number-rank">3</div>
+                <div class="image-container">
+                    <img src="https://occ-0-4409-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABaBljvFdAV1SGGPNXCcLpojtQjNb4MKKevyP-yHCBfzIW1zsZ-8lMn0-MwNMua8X5VZ0yjjzrfAZ4QFqxDdAIcVxsnTAtj2JNIUSZt5IEgJ15eSk4YSmd0XZk0PBW_XNHsbL.webp?r=1c2"
+                        alt="Maa Behen">
+                </div>
+            </div>
+
+            <div class="trending-card">
+                <div class="number-rank">4</div>
+                <div class="image-container">
+                    <img src="https://occ-0-4409-3646.1.nflxso.net/dnm/api/v6/mAcAr9TxZIVbINe88xb3Teg5_OA/AAAABX53OTVB4PHxPJ_KxgZ-ueIbVcG-Q3TonP-SvZpJi1z2NAzj6KCwG8lC0GdNsLXuaAdwGuOkYEhSiSEmr2-zw3jxB_8HU3H8heU.webp?r=a41"
+                        alt="India's Got Latent">
+                </div>
+            </div>
+
+            <button class="next-arrow" aria-label="Next Content">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M9 5L16 12L9 19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </button>
+        </div>
+    </div>
+    <div class="separation"></div>
+
+    <section class="first second">
+
+        <div class="reasons-container">
+            <h2 class="reasons-title">More reasons to join</h2>
+            <div class="reasons-grid">
+                <div class="reasons-card">
+                    <h3>Enjoy on your TV</h3>
+                    <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p>
+                    <div class="card-icon-wrapper"><span class="mock-icon">📺</span></div>
+                </div>
+                <div class="reasons-card">
+                    <h3>Download your shows to watch offline</h3>
+                    <p>Save your favourites easily and always have something to watch.</p>
+                    <div class="card-icon-wrapper"><span class="mock-icon">📥</span></div>
+                </div>
+                <div class="reasons-card">
+                    <h3>Watch everywhere</h3>
+                    <p>Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</p>
+                    <div class="card-icon-wrapper"><span class="mock-icon">🔭</span></div>
+                </div>
+                <div class="reasons-card">
+                    <h3>Create profiles for kids</h3>
+                    <p>Send kids on adventures with their favourite characters in a space made just for them—free with
+                        your membership.</p>
+                    <div class="card-icon-wrapper"><span class="mock-icon">🧸</span></div>
+                </div>
+            </div>
+        </div>
+        <section class="faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-container">
+                <div class="faqbox">
+                    <span>What is Netflix?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faqbox">
+                    <span>How much does Netflix cost?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faqbox">
+                    <span>Where can I watch?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faqbox">
+                    <span>How do I cancel?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faqbox">
+                    <span>What can I watch on Netflix?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faqbox">
+                    <span>Is Netflix good for kids?</span>
+                    <span class="faq-icon">+</span>
+                </div>
+            </div>
+
+            <div class="faq-cta">
+                <p>Ready to watch? Enter your email to create or restart your membership.</p>
+                <div class="cta-form">
+                    <input type="email" placeholder="Email address">
+                    <button class="btn-red">Get Started &gt;</button>
+                </div>
+            </div>
+        </section>
+
+        <div class="separation"></div>
+
+        <footer>
+            <div class="questions">
+                Questions? Call <a href="tel:000-800-919-1743">000-800-919-1743</a>
+            </div>
+
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <a href="#">FAQ</a>
+                    <a href="#">Investor Relations</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Speed Test</a>
+                </div>
+
+                <div class="footer-column">
+                    <a href="#">Help Centre</a>
+                    <a href="#">Jobs</a>
+                    <a href="#">Cookie Preferences</a>
+                    <a href="#">Legal Notices</a>
+                </div>
+
+                <div class="footer-column">
+                    <a href="#">Account</a>
+                    <a href="#">Ways to Watch</a>
+                    <a href="#">Corporate Information</a>
+                    <a href="#">Only on Netflix</a>
+                </div>
+
+                <div class="footer-column">
+                    <a href="#">Media Centre</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Contact Us</a>
+                </div>
+            </div>
+
+            <div class="footer-language">
+                <div class="language-dropdown">
+                    <svg class="translate-icon" viewBox="0 -960 960 960" fill="currentColor">
+                        <path
+                            d="m476-80 182-480h84l182 480h-84l-43-120H521l-43 120h-45Zm98-186h114l-56-156h-2l-56 156ZM120-280v-80h280v80H120Zm146-120q-31-54-53-112T172-612h92q12 30 27.5 58t36.5 56q35-37 61.5-81.5T434-680H40v-80h320v-80h80v80h320v80H480q-17 47-44 92.5T374-506q42 45 93 80t111 50l-32 84q-69-21-130.5-62.5T302-452q-35 39-77 71.5T140-350l-22-68q48-18 89.5-45.5T266-400Z" />
+                    </svg>
+                    <select>
+                        <option value="en" selected>English</option>
+                        <option value="hi">हिन्दी (Hindi)</option>
+                    </select>
+                </div>
+            </div>
+
+            <p class="footer-region">Netflix India</p>
+            <p class="footer-captcha">This page is protected by Google reCAPTCHA to ensure you're not a bot.</p>
+        </footer>
+</body>
+
+</html>
